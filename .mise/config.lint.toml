@@ -9,7 +9,7 @@
 'aqua:crate-ci/typos' = '1.53.0'
 'aqua:tombi-toml/tombi' = '1.11.3'
 'npm:@commitlint/cli' = '21.3.0'
-'npm:renovate' = { version = '44.264.1', bun_args = '--trust', trust_policy_excludes = [
+'npm:renovate' = { version = '45.30.3', bun_args = '--trust', trust_policy_excludes = [
   '@yarnpkg/libzip@3.2.2',
 ] }
 'npm:markdownlint-cli2' = '0.24.2'

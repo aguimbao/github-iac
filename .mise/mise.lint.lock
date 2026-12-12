@@ -498,9 +498,9 @@ backend = "npm:markdownlint-cli2"
 specifiers = ["0.24.2"]
 
 [[tools."npm:renovate"]]
-version = "44.264.1"
+version = "45.30.3"
 backend = "npm:renovate"
-specifiers = ["44.264.1"]
+specifiers = ["45.30.3"]
 
 [tools."npm:renovate".options]
 bun_args = "--trust"
