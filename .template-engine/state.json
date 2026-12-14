@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "files": {
+    ".editorconfig": [
+      {
+        "origins": ["repository:editorconfig:settings"],
+        "sha256": "0785fa0a8a7f4c327d6c57a2cc787cfdfd51671802ad35296c45ca694b900776"
+      }
+    ],
+    ".gitattributes": [
+      {
+        "origins": ["repository:gitattributes:settings"],
+        "sha256": "72fdbedbce3bd023d07d3619730e25b81b756e435f416846f7e019250e737c7b"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "sources": {
+    "repository": {
+      "source": {
+        "git": "https://github.com/aguimbao/repository.git",
+        "ref": "refs/heads/main"
+      },
+      "rev": "0fa3a4b5786fbf27d5a3a9959b689f704daf0b4e",
+      "files": {
+        ".template-engine/exports.json": "ca9acb787ce73a9734d075863830da814475e689a5ba96ab57dd2695ca0a6c58",
+        "default/module.json": "a24649751c3bc30d5714a78a656628bd54ad8d688bf43c5bd8adc48769fdb537",
+        "editorconfig/editorconfig": "0785fa0a8a7f4c327d6c57a2cc787cfdfd51671802ad35296c45ca694b900776",
+        "editorconfig/module.json": "9c448298ee310c7da22232ec3cac1af06619c4689c822657891fc0a944da38a9",
+        "gitattributes/gitattributes": "72fdbedbce3bd023d07d3619730e25b81b756e435f416846f7e019250e737c7b",
+        "gitattributes/module.json": "bda471dcccac4acd531f45e3a31e368cd23244a844c619ba5bc08fb13c2b397c"
+      }
+    }
+  }
+}

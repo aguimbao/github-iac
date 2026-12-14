@@ -1,0 +1,30 @@
+{
+  "customManagers": [
+    {
+      "customType": "regex",
+      "managerFilePatterns": ["/^\\.template-engine\\/lock\\.json$/"],
+      "matchStrings": [
+        "\"git\":\\s*\"(?<depName>https://github\\.com/aguimbao/repository\\.git)\",\\s*\"ref\":\\s*\"refs/heads/(?<currentValue>main)\"\\s*\\},\\s*\"rev\":\\s*\"(?<currentDigest>[a-f0-9]{40})\""
+      ],
+      "datasourceTemplate": "git-refs"
+    }
+  ],
+  "packageRules": [
+    {
+      "matchFileNames": [".template-engine/lock.json"],
+      "groupName": "template sources",
+      "matchUpdateTypes": ["digest"],
+      "postUpgradeTasks": {
+        "commands": ["node /proposal/copy.mjs"],
+        "executionMode": "branch",
+        "fileFilters": [
+          ".template-engine/lock.json",
+          ".template-engine/state.json",
+          ".editorconfig",
+          ".gitattributes"
+        ]
+      }
+    }
+  ],
+  "allowedCommands": ["^node /proposal/copy[.]mjs$"]
+}
