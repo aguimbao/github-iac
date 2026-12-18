@@ -1,3 +1,5 @@
 node_modules/
 fnox*local.toml
 data.private.json
+/.template-engine/pending.json
+/.template-engine/pending.json.age

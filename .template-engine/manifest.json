@@ -1,0 +1,11 @@
+{
+  "schema": 2,
+  "sources": {
+    "repository": { "git": "https://github.com/aguimbao/repository.git", "ref": "refs/heads/main" }
+  },
+  "imports": ["repository:default"],
+  "format": {
+    "command": ["oxfmt", "--write", "--no-error-on-unmatched-pattern"],
+    "inputs": [".editorconfig"]
+  }
+}
