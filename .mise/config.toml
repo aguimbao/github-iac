@@ -9,7 +9,7 @@ locked = true
 bun = 'aqua:oven-sh/bun'
 
 [tools]
-'aqua:nushell/nushell' = '0.117.0'
+'aqua:nushell/nushell' = '0.118.0'
 node = '26.13.1'
 bun = '1.5.0'
 
