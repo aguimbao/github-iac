@@ -44,139 +44,139 @@ url = "https://github.com/apple/pkl/releases/download/0.33.2/pkl-windows-amd64.e
 url_api = "https://api.github.com/repos/apple/pkl/releases/assets/897409433"
 
 [[tools."aqua:crate-ci/typos"]]
-version = "1.53.0"
+version = "1.54.1"
 backend = "aqua:crate-ci/typos"
-specifiers = ["1.53.0"]
+specifiers = ["1.54.1"]
 
 [tools."aqua:crate-ci/typos"."platforms.linux-arm64"]
-checksum = "sha256:836dc050ba38f728ec8ed35ecb6d47d2959a8a6a9f22003c2dac0e08e605f7e6"
+checksum = "sha256:714fb318cfb536f31919d11b9876207ee2eae12b60f9d1ed6e9ca457e0ee273a"
 checksum_source = "mise-versions"
-url = "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/815613697"
+url = "https://github.com/crate-ci/typos/releases/download/v1.54.1/typos-v1.54.1-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/987222021"
 
 [tools."aqua:crate-ci/typos"."platforms.linux-arm64-musl"]
-checksum = "sha256:836dc050ba38f728ec8ed35ecb6d47d2959a8a6a9f22003c2dac0e08e605f7e6"
+checksum = "sha256:714fb318cfb536f31919d11b9876207ee2eae12b60f9d1ed6e9ca457e0ee273a"
 checksum_source = "mise-versions"
-url = "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/815613697"
+url = "https://github.com/crate-ci/typos/releases/download/v1.54.1/typos-v1.54.1-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/987222021"
 
 [tools."aqua:crate-ci/typos"."platforms.linux-x64"]
-checksum = "sha256:e9f7ad767336661a22b4977e929bdb8fef3d3d1ddb630e0cace651058e762681"
+checksum = "sha256:35f9abe76a0aa880fec9c7a26534382802481387c1e17635b0988eb76690d295"
 checksum_source = "mise-versions"
-url = "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/815616265"
+url = "https://github.com/crate-ci/typos/releases/download/v1.54.1/typos-v1.54.1-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/987223937"
 
 [tools."aqua:crate-ci/typos"."platforms.linux-x64-musl"]
-checksum = "sha256:e9f7ad767336661a22b4977e929bdb8fef3d3d1ddb630e0cace651058e762681"
+checksum = "sha256:35f9abe76a0aa880fec9c7a26534382802481387c1e17635b0988eb76690d295"
 checksum_source = "mise-versions"
-url = "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/815616265"
+url = "https://github.com/crate-ci/typos/releases/download/v1.54.1/typos-v1.54.1-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/987223937"
 
 [tools."aqua:crate-ci/typos"."platforms.macos-arm64"]
-checksum = "sha256:a4877e9ec7062dcd4115a65184c31452dbdc59f06e42c81e13a2230710d92717"
+checksum = "sha256:22741acbf3a9f9b7d70bac5219a93594840f32ec646653eb15b86b9ec3d3ac57"
 checksum_source = "mise-versions"
-url = "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/815617361"
+url = "https://github.com/crate-ci/typos/releases/download/v1.54.1/typos-v1.54.1-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/987233925"
 
 [tools."aqua:crate-ci/typos"."platforms.macos-x64"]
-checksum = "sha256:5324d78ad8e0ee0579e515fdfb473c5730b5c76ebbc3da99832f5c48bd08e3b2"
+checksum = "sha256:cb87c4f7f191911392c6a4f192ce1ca97eeeeb7ad6f7e7a1b898848ec8512fe3"
 checksum_source = "mise-versions"
-url = "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/815615423"
+url = "https://github.com/crate-ci/typos/releases/download/v1.54.1/typos-v1.54.1-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/987233213"
 
 [tools."aqua:crate-ci/typos"."platforms.windows-x64"]
-checksum = "sha256:275d91f4f695cd26a1f296154e4073ff1efbbe7ebbdd6d041ed5cd5dd96ebf1b"
+checksum = "sha256:b47b47694578064d30fa1f13b5f05b87edc9dda81ca9fdc05630c1f1cdb47525"
 checksum_source = "mise-versions"
-url = "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/815616739"
+url = "https://github.com/crate-ci/typos/releases/download/v1.54.1/typos-v1.54.1-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/987227270"
 
 [[tools."aqua:hadolint/hadolint"]]
-version = "2.17.0"
+version = "2.20.0"
 backend = "aqua:hadolint/hadolint"
-specifiers = ["2.17.0"]
+specifiers = ["2.20.0"]
 
 [tools."aqua:hadolint/hadolint"."platforms.linux-arm64"]
-checksum = "sha256:10253e832d05a2a0abeae267260d2b046517b7e6249340f55672b6eb300f6ecf"
-url = "https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-linux-arm64"
-url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/901831760"
+checksum = "sha256:9c0791d5c7321fcfdf12ff0371bbda9ae21af41e64abd2b9fda2a2cc43b421f6"
+url = "https://github.com/hadolint/hadolint/releases/download/v2.20.0/hadolint-linux-arm64"
+url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/975185187"
 provenance = "github-attestations"
 
 [tools."aqua:hadolint/hadolint"."platforms.linux-arm64-musl"]
-checksum = "sha256:10253e832d05a2a0abeae267260d2b046517b7e6249340f55672b6eb300f6ecf"
-url = "https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-linux-arm64"
-url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/901831760"
+checksum = "sha256:9c0791d5c7321fcfdf12ff0371bbda9ae21af41e64abd2b9fda2a2cc43b421f6"
+url = "https://github.com/hadolint/hadolint/releases/download/v2.20.0/hadolint-linux-arm64"
+url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/975185187"
 provenance = "github-attestations"
 
 [tools."aqua:hadolint/hadolint"."platforms.linux-x64"]
-checksum = "sha256:f6b18723466c74b16396a3d9a7018a7822592978a7246ddb6f4e2de1357706b3"
-url = "https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-linux-x86_64"
-url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/901831763"
+checksum = "sha256:dd80566ef40c34262073b2a01cef83e1d7c7aabafcc389723cc8e2d8a1688c3a"
+url = "https://github.com/hadolint/hadolint/releases/download/v2.20.0/hadolint-linux-x86_64"
+url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/975185188"
 provenance = "github-attestations"
 
 [tools."aqua:hadolint/hadolint"."platforms.linux-x64-musl"]
-checksum = "sha256:f6b18723466c74b16396a3d9a7018a7822592978a7246ddb6f4e2de1357706b3"
-url = "https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-linux-x86_64"
-url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/901831763"
+checksum = "sha256:dd80566ef40c34262073b2a01cef83e1d7c7aabafcc389723cc8e2d8a1688c3a"
+url = "https://github.com/hadolint/hadolint/releases/download/v2.20.0/hadolint-linux-x86_64"
+url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/975185188"
 provenance = "github-attestations"
 
 [tools."aqua:hadolint/hadolint"."platforms.macos-arm64"]
-checksum = "sha256:bb33421eb8104943f62039656aeb8396a2fbc129a3f83f658217c54ca10c04f2"
-url = "https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-macos-arm64"
-url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/901831756"
+checksum = "sha256:161c7c6509f0e8bced9666ad24ce5974a82a70c2a3ccebe4f391d0a6daffa1ed"
+url = "https://github.com/hadolint/hadolint/releases/download/v2.20.0/hadolint-macos-arm64"
+url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/975185195"
 provenance = "github-attestations"
 
 [tools."aqua:hadolint/hadolint"."platforms.macos-x64"]
-checksum = "sha256:e72f0589bdc81a19cc83e4f5ca2f8c74be812fc6c158aacc04a3b56cfe944dc4"
-url = "https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-macos-x86_64"
-url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/901831757"
+checksum = "sha256:fc0dc8f97ecbc04fae99eee7f73139b0b5f1a1534c98f22f2048afda62633e9b"
+url = "https://github.com/hadolint/hadolint/releases/download/v2.20.0/hadolint-macos-x86_64"
+url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/975185194"
 provenance = "github-attestations"
 
 [tools."aqua:hadolint/hadolint"."platforms.windows-x64"]
-checksum = "sha256:c091485e4f0aff4756fb55162f47de3188e052f80dcc2faf01b456ab3bd0795a"
-url = "https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-windows-x86_64.exe"
-url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/901831762"
+checksum = "sha256:53abab1340c7613921c3a12d9fa1ef348c28e200e7986ac5e27cf370cef4c4bb"
+url = "https://github.com/hadolint/hadolint/releases/download/v2.20.0/hadolint-windows-x86_64.exe"
+url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/975185192"
 provenance = "github-attestations"
 
 [[tools."aqua:jdx/hk"]]
-version = "2.18.0"
+version = "2.20.0"
 backend = "aqua:jdx/hk"
-specifiers = ["2.18.0"]
+specifiers = ["2.20.0"]
 unsupported_platforms = ["macos-x64"]
 
 [tools."aqua:jdx/hk"."platforms.linux-arm64"]
-checksum = "sha256:d5e23a3802b83561bee53e7857ba770992a38b69618ee2c6e191e3255e68a521"
-url = "https://github.com/jdx/hk/releases/download/v2.18.0/hk-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/jdx/hk/releases/assets/903038572"
+checksum = "sha256:b2495e12a4cd8d163d1b98f3b6f530e2a3829fbfddf110aea0d2345f661bb93e"
+url = "https://github.com/jdx/hk/releases/download/v2.20.0/hk-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/jdx/hk/releases/assets/985241767"
 provenance = "github-attestations"
 
 [tools."aqua:jdx/hk"."platforms.linux-arm64-musl"]
-checksum = "sha256:d5e23a3802b83561bee53e7857ba770992a38b69618ee2c6e191e3255e68a521"
-url = "https://github.com/jdx/hk/releases/download/v2.18.0/hk-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/jdx/hk/releases/assets/903038572"
+checksum = "sha256:b2495e12a4cd8d163d1b98f3b6f530e2a3829fbfddf110aea0d2345f661bb93e"
+url = "https://github.com/jdx/hk/releases/download/v2.20.0/hk-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/jdx/hk/releases/assets/985241767"
 provenance = "github-attestations"
 
 [tools."aqua:jdx/hk"."platforms.linux-x64"]
-checksum = "sha256:f9e7474101c07082c5c2f527a133099429d744fe82d8cc5f61f58e5e1095e6dd"
-url = "https://github.com/jdx/hk/releases/download/v2.18.0/hk-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/jdx/hk/releases/assets/903038684"
+checksum = "sha256:cb725f60196130667a3345a16ecbb9fbfe2c0cac0d1febf5dfc5c6cfaf8eaef2"
+url = "https://github.com/jdx/hk/releases/download/v2.20.0/hk-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/jdx/hk/releases/assets/985242143"
 provenance = "github-attestations"
 
 [tools."aqua:jdx/hk"."platforms.linux-x64-musl"]
-checksum = "sha256:f9e7474101c07082c5c2f527a133099429d744fe82d8cc5f61f58e5e1095e6dd"
-url = "https://github.com/jdx/hk/releases/download/v2.18.0/hk-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/jdx/hk/releases/assets/903038684"
+checksum = "sha256:cb725f60196130667a3345a16ecbb9fbfe2c0cac0d1febf5dfc5c6cfaf8eaef2"
+url = "https://github.com/jdx/hk/releases/download/v2.20.0/hk-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/jdx/hk/releases/assets/985242143"
 provenance = "github-attestations"
 
 [tools."aqua:jdx/hk"."platforms.macos-arm64"]
-checksum = "sha256:89beae745e524c261604c859eee0e90cff079dd5642dd89d71422eea5c5daa01"
-url = "https://github.com/jdx/hk/releases/download/v2.18.0/hk-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/jdx/hk/releases/assets/903038579"
+checksum = "sha256:9fb30b40eac5f126f770b0d3b2b37a039ce3edccfdfa587a86a5cdeaa863b32d"
+url = "https://github.com/jdx/hk/releases/download/v2.20.0/hk-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/jdx/hk/releases/assets/985241509"
 provenance = "github-attestations"
 
 [tools."aqua:jdx/hk"."platforms.windows-x64"]
-checksum = "sha256:d5befdfb06ebf9252415e6dcaff6060169fd83695586c77e19d5dc2427733647"
-url = "https://github.com/jdx/hk/releases/download/v2.18.0/hk-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/jdx/hk/releases/assets/903038577"
+checksum = "sha256:6298dc3fe9bab106dec34c1a54b4dc809bf540dd246f71554d7977d0ba6f3758"
+url = "https://github.com/jdx/hk/releases/download/v2.20.0/hk-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/jdx/hk/releases/assets/985242000"
 provenance = "github-attestations"
 
 [[tools."aqua:koalaman/shellcheck"]]
@@ -354,50 +354,29 @@ url_api = "https://api.github.com/repos/rhysd/actionlint/releases/assets/3849249
 provenance = "github-attestations"
 
 [[tools."aqua:tombi-toml/tombi"]]
-version = "1.12.1"
+version = "1.12.12"
 backend = "aqua:tombi-toml/tombi"
-specifiers = ["1.12.1"]
+specifiers = ["1.12.12"]
 
 [tools."aqua:tombi-toml/tombi"."platforms.linux-arm64"]
-checksum = "sha256:44cb07157f8638423b6c3f78f5f7c99286cbc2ff7c70d0de12f68039c4a63d61"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645841"
 provenance = "github-attestations"
 
 [tools."aqua:tombi-toml/tombi"."platforms.linux-arm64-musl"]
-checksum = "sha256:44cb07157f8638423b6c3f78f5f7c99286cbc2ff7c70d0de12f68039c4a63d61"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645841"
 provenance = "github-attestations"
 
 [tools."aqua:tombi-toml/tombi"."platforms.linux-x64"]
-checksum = "sha256:d7b4d8e8934e28fce9675e6bab8208c0f640867c1fffc32f611da0203c6b3f3c"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645938"
 provenance = "github-attestations"
 
 [tools."aqua:tombi-toml/tombi"."platforms.linux-x64-musl"]
-checksum = "sha256:d7b4d8e8934e28fce9675e6bab8208c0f640867c1fffc32f611da0203c6b3f3c"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645938"
 provenance = "github-attestations"
 
 [tools."aqua:tombi-toml/tombi"."platforms.macos-arm64"]
-checksum = "sha256:1ca8be7d5be04c18287559d5021056e85669e36d3e770e65eff5b1674bbbf21e"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645847"
 provenance = "github-attestations"
 
 [tools."aqua:tombi-toml/tombi"."platforms.macos-x64"]
-checksum = "sha256:cc4bcc81229226cf8be9ced9125718211232799ff577563fb68b63f29c92fd29"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645850"
 provenance = "github-attestations"
 
 [tools."aqua:tombi-toml/tombi"."platforms.windows-x64"]
-checksum = "sha256:0eb30c574f434a2037e7785d5a9de54574d5424bc9249826493003aa33a39d40"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645934"
 provenance = "github-attestations"
 
 [[tools."aqua:wasilibs/go-yamllint"]]
@@ -448,50 +427,50 @@ url_api = "https://api.github.com/repos/wasilibs/go-yamllint/releases/assets/344
 provenance = "github-attestations"
 
 [[tools."aqua:zizmorcore/zizmor"]]
-version = "1.33.1"
+version = "1.34.0"
 backend = "aqua:zizmorcore/zizmor"
-specifiers = ["1.33.1"]
+specifiers = ["1.34.0"]
 
 [tools."aqua:zizmorcore/zizmor"."platforms.linux-arm64"]
-checksum = "sha256:aa487c792a7cbbe86e4f8dccd3b66de33b3b51813c090aaa0842d7ea08a3fc35"
-url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655950"
+checksum = "sha256:c150b694fae62a0e7f543dfac0ddb3d2662a2016d3948e5fb7c15ac28212f75f"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.34.0/zizmor-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/966938636"
 provenance = "github-attestations"
 
 [tools."aqua:zizmorcore/zizmor"."platforms.linux-arm64-musl"]
-checksum = "sha256:aa487c792a7cbbe86e4f8dccd3b66de33b3b51813c090aaa0842d7ea08a3fc35"
-url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655950"
+checksum = "sha256:c150b694fae62a0e7f543dfac0ddb3d2662a2016d3948e5fb7c15ac28212f75f"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.34.0/zizmor-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/966938636"
 provenance = "github-attestations"
 
 [tools."aqua:zizmorcore/zizmor"."platforms.linux-x64"]
-checksum = "sha256:3e6a301c7a820a2501915f5a9de8c0486da82bdec7965f068477538a98743d43"
-url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655958"
+checksum = "sha256:00033f081cb32597a3b65c1eb127d463fa2ea3a568ff3f0c0a0b7eeb4c0fed50"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.34.0/zizmor-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/966938639"
 provenance = "github-attestations"
 
 [tools."aqua:zizmorcore/zizmor"."platforms.linux-x64-musl"]
-checksum = "sha256:3e6a301c7a820a2501915f5a9de8c0486da82bdec7965f068477538a98743d43"
-url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655958"
+checksum = "sha256:00033f081cb32597a3b65c1eb127d463fa2ea3a568ff3f0c0a0b7eeb4c0fed50"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.34.0/zizmor-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/966938639"
 provenance = "github-attestations"
 
 [tools."aqua:zizmorcore/zizmor"."platforms.macos-arm64"]
-checksum = "sha256:68516d45723aac36e9c87c47d56e8418009fcb919c6ceb44514d85b9d0c1c011"
-url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655957"
+checksum = "sha256:11900d0d5422481b8991367e94ae4951f351060948e3ba8cd5d7436c6bc8ae0d"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.34.0/zizmor-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/966938646"
 provenance = "github-attestations"
 
 [tools."aqua:zizmorcore/zizmor"."platforms.macos-x64"]
-checksum = "sha256:8b609d38243c6dd6ddd29bf93d02d886eb507383fe4735b1cde73e66e4de4f29"
-url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655956"
+checksum = "sha256:ac98b6446bc3bf7d47f977414ffb2f4a61f870bfcd6dc264a859f96b958923e0"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.34.0/zizmor-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/966938648"
 provenance = "github-attestations"
 
 [tools."aqua:zizmorcore/zizmor"."platforms.windows-x64"]
-checksum = "sha256:f02ebeedf651da468b4de19d31f0609050af74e11be41dc46d82e355cf44f68b"
-url = "https://github.com/zizmorcore/zizmor/releases/download/v1.33.1/zizmor-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/780655954"
+checksum = "sha256:c80588cb3a9e2babd751f8eb0af2952b1e678b663ad35b0e75a67042514b76ba"
+url = "https://github.com/zizmorcore/zizmor/releases/download/v1.34.0/zizmor-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/966938651"
 provenance = "github-attestations"
 
 [[tools."npm:@commitlint/cli"]]
